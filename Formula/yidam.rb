@@ -11,17 +11,17 @@
 class Yidam < Formula
   desc "Corpus analysis and index CLI for yidam-derived repositories"
   homepage "https://github.com/goedelsoup/yidam"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.30.0/yidam-0.30.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8f95c0a10d9c949e11fa68295dd2002b5812ad632e2f16f6ecef989ca259ad92"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.31.0/yidam-0.31.0-aarch64-apple-darwin.tar.gz"
+      sha256 "056e6e47e01a4ca2ae5e9accb11f7a479ee25c6023222e9ffd54baf03625a0a2"
     end
     on_intel do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.30.0/yidam-0.30.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8be9beaa5dda43cbc53a76b671a3e664a4e1019c086ba5e3bba2e8b03d9172ee"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.31.0/yidam-0.31.0-x86_64-apple-darwin.tar.gz"
+      sha256 "698d7a66b7001c9e9821623ee12ef2e0574946f3ea638bdec16a365ee2d08159"
       # The one target `ort` publishes no prebuilt ONNX Runtime for, so this
       # binary loads libonnxruntime.dylib (1.24 or newer) when a command embeds.
       # Every other platform's binary links the runtime statically.
@@ -31,12 +31,12 @@ class Yidam < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.30.0/yidam-0.30.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "de4619301a39f25ff99128b80a59d4cc1e2aa62e66105672066e5fa95c51501c"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.31.0/yidam-0.31.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4960ff509e021829405fec017950b76676adb0ada17d79c41607ba22bdf8a97a"
     end
     on_intel do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.30.0/yidam-0.30.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "875de8b52fc9625fe1295bd0ae5be95581693fc391b2119eb5803706d7c72323"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.31.0/yidam-0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bdd83f1b44abafdd1902bc846884ed60eb02257028dbe66e0a3b83280f6c7c67"
     end
   end
 
