@@ -1,16 +1,16 @@
-# goedelsoup/homebrew-tap
+# rigpai/homebrew-tap
 
-Homebrew formulae for [goedelsoup](https://github.com/goedelsoup) tools.
+Homebrew formulae for [rigpai](https://github.com/rigpai) tools.
 
 ```sh
-brew install goedelsoup/tap/yidam
+brew install rigpai/tap/yidam
 ```
 
 ## What is in here
 
 | Formula | Upstream | What it is |
 |---|---|---|
-| `yidam` | [goedelsoup/yidam](https://github.com/goedelsoup/yidam) | Corpus analysis and index CLI for yidam-derived repositories |
+| `yidam` | [rigpai/yidam](https://github.com/rigpai/yidam) | Corpus analysis and index CLI for yidam-derived repositories |
 
 `yidam` is a **binary** formula. It downloads the prebuilt light `reports` build
 for your platform from the upstream release and verifies its checksum — the
@@ -21,7 +21,7 @@ remains a source build; see the upstream README.
 ## Do not edit the formulae
 
 `Formula/yidam.rb` is **generated**. Upstream's release workflow runs
-[`render-formula.sh`](https://github.com/goedelsoup/yidam/blob/main/render-formula.sh)
+[`render-formula.sh`](https://github.com/rigpai/yidam/blob/main/render-formula.sh)
 against the checksums of the assets it has just published, and pushes the result
 here. A hand edit survives until the next release and then vanishes without a
 trace.
