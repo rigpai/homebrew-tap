@@ -6,22 +6,22 @@
 #
 # A binary formula, not a source one. The whole point of the tap is to skip a
 # compile: the default build is what ships, semantic retrieval included, and
-# `--features full` (the sqlite export, the gluon calculators) remains a source
+# `--features full` (the sqlite export, symbol pins) remains a source
 # build.
 class Yidam < Formula
   desc "Knowledge graphs in git that people and agents write together, with a CLI that checks every change"
   homepage "https://github.com/goedelsoup/yidam"
-  version "0.37.0"
+  version "0.38.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.37.0/yidam-0.37.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5b089c096b515217db417ef30506c0974d2313b1f0977c318736bdf18dc3402d"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-aarch64-apple-darwin.tar.gz"
+      sha256 "da829a146680a8ff3ac01fc369ed132187f19d24e1cd164db657eeb77363c9cf"
     end
     on_intel do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.37.0/yidam-0.37.0-x86_64-apple-darwin.tar.gz"
-      sha256 "887e588e3c09ac35390ff211a9481f48c5bb8e6a8521ee8d16aed8961e263a72"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-x86_64-apple-darwin.tar.gz"
+      sha256 "71f19a160c631e8c581f2ef1e093d83de546caa68ef4168bf397108e13e3e0f5"
       # The one target `ort` publishes no prebuilt ONNX Runtime for, so this
       # binary loads libonnxruntime.dylib (1.24 or newer) when a command embeds.
       # Every other platform's binary links the runtime statically.
@@ -31,12 +31,12 @@ class Yidam < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.37.0/yidam-0.37.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4b4689a98d09df058655ab6d57d2222c32d855d0fc3fe76a71c727f1ff511052"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "67521eed0626b57031959e688715a3d4310f399f26e63cca6d8af2c252f903e3"
     end
     on_intel do
-      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.37.0/yidam-0.37.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3b499b88863cd67acbb4a4a0fa24f7326941c1201daeaeae7b53d5786ea7b791"
+      url "https://github.com/goedelsoup/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8fd3f74aefffe6e70e8d2d9e5d73ac6a34f8e7efabe84f50f3fdc9423a723ff9"
     end
   end
 
