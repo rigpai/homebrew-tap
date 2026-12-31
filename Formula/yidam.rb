@@ -11,17 +11,17 @@
 class Yidam < Formula
   desc "Knowledge graphs in git that people and agents write together, with a CLI that checks every change"
   homepage "https://github.com/rigpai/yidam"
-  version "0.38.0"
+  version "0.39.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rigpai/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-aarch64-apple-darwin.tar.gz"
-      sha256 "da829a146680a8ff3ac01fc369ed132187f19d24e1cd164db657eeb77363c9cf"
+      url "https://github.com/rigpai/yidam/releases/download/cli/v0.39.0/yidam-0.39.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f0813ce6bbd72a09af5f2e4eb487dbd172d275da23ea4c528b7f7aaa3e4cd3aa"
     end
     on_intel do
-      url "https://github.com/rigpai/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-x86_64-apple-darwin.tar.gz"
-      sha256 "71f19a160c631e8c581f2ef1e093d83de546caa68ef4168bf397108e13e3e0f5"
+      url "https://github.com/rigpai/yidam/releases/download/cli/v0.39.0/yidam-0.39.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3d0d7355f5df1fee3c578f10ed95cba69f74999df4aea29418dfe5e01ac56d55"
       # The one target `ort` publishes no prebuilt ONNX Runtime for, so this
       # binary loads libonnxruntime.dylib (1.24 or newer) when a command embeds.
       # Every other platform's binary links the runtime statically.
@@ -31,12 +31,12 @@ class Yidam < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/rigpai/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "67521eed0626b57031959e688715a3d4310f399f26e63cca6d8af2c252f903e3"
+      url "https://github.com/rigpai/yidam/releases/download/cli/v0.39.0/yidam-0.39.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f5a552d4ba02b5e69d10df94be013f62dfc17ac50377daf17f994ed5ac3d70e5"
     end
     on_intel do
-      url "https://github.com/rigpai/yidam/releases/download/cli/v0.38.0/yidam-0.38.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8fd3f74aefffe6e70e8d2d9e5d73ac6a34f8e7efabe84f50f3fdc9423a723ff9"
+      url "https://github.com/rigpai/yidam/releases/download/cli/v0.39.0/yidam-0.39.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "784aa329808fa31024f79fd1be852cecebf7a049a31b43546c1208dc222a7f02"
     end
   end
 
